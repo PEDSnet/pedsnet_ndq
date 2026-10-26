@@ -7,5 +7,5 @@ condsall-cid,Conditions,cdm,condition_occurrence,"SNOMED,OMOP Extension",conditi
 drugsall-cid,Drugs,cdm,drug_exposure,"RxNorm, RxNorm Extension, NDC",drug_concept_id,
 immsall-cid,Immunizations,cdm,immunization,CVX,immunization_concept_id,
 drugsall-doseunitcid,"Drugs, dosage unit",cdm,drug_exposure,UCUM,dose_unit_concept_id,
-procsall-scid,Procedures (source concept),cdm,procedure_occurrence,"ICD10CM,CPT4,ICD9CM,ICD10,ICD9,ICD10PCS,ICD9Proc,HCPCS",procedure_source_concept_id,
+procsall-scid,Procedures (source concept),cdm,procedure_occurrence,"ICD10CM,CPT4,ICD9CM,ICD10,ICD9,ICD10PCS,ICD9Proc,HCPCS,LOINC",procedure_source_concept_id,
 labsall-cid,Labs,cdm,measurement_labs,"LOINC, SNOMED, PEDSnet",measurement_concept_id,

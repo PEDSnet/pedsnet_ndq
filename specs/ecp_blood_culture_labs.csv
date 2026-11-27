@@ -112,3 +112,4 @@ concept_id,concept_code,concept_name,vocabulary_id
 3005745,17928-3,Bacteria identified in Blood by Aerobe culture,LOINC
 36203578,85775-5,Enterococcus sp DNA [Presence] by NAA with non-probe detection in Positive blood culture,LOINC
 36203584,85784-7,Candida parapsilosis DNA [Presence] by NAA with non-probe detection in Positive blood culture,LOINC
+1176227,90423-5,"Microorganism preliminary growth detection panel - Blood by Culture",LOINC

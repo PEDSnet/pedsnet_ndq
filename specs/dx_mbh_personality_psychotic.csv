@@ -1,0 +1,33 @@
+﻿concept_id,concept_code,vocabulary_id,concept_name,category
+35207117,F06.0,ICD10CM,Psychotic disorder with hallucinations due to known physiological condition,Personality and Psychotic Disorders
+35207119,F06.2,ICD10CM,Psychotic disorder with delusions due to known physiological condition,Personality and Psychotic Disorders
+35207128,F20.2,ICD10CM,Catatonic schizophrenia,Personality and Psychotic Disorders
+35207129,F20.3,ICD10CM,Undifferentiated schizophrenia,Personality and Psychotic Disorders
+35207130,F20.5,ICD10CM,Residual schizophrenia,Personality and Psychotic Disorders
+45562038,F20.81,ICD10CM,Schizophreniform disorder,Personality and Psychotic Disorders
+45547696,F20.89,ICD10CM,Other schizophrenia,Personality and Psychotic Disorders
+35207131,F20.9,ICD10CM,"Schizophrenia, unspecified",Personality and Psychotic Disorders
+35207132,F21,ICD10CM,Schizotypal disorder,Personality and Psychotic Disorders
+35207133,F22,ICD10CM,Delusional disorders,Personality and Psychotic Disorders
+35207134,F23,ICD10CM,Brief psychotic disorder,Personality and Psychotic Disorders
+35207135,F24,ICD10CM,Shared psychotic disorder,Personality and Psychotic Disorders
+35207136,F25.0,ICD10CM,"Schizoaffective disorder, bipolar type",Personality and Psychotic Disorders
+35207137,F25.1,ICD10CM,"Schizoaffective disorder, depressive type",Personality and Psychotic Disorders
+35207138,F25.8,ICD10CM,Other schizoaffective disorders,Personality and Psychotic Disorders
+35207139,F25.9,ICD10CM,"Schizoaffective disorder, unspecified",Personality and Psychotic Disorders
+35207140,F28,ICD10CM,Other psychotic disorder not due to a substance or known physiological condition,Personality and Psychotic Disorders
+35207141,F29,ICD10CM,Unspecified psychosis not due to a substance or known physiological condition,Personality and Psychotic Disorders
+35207211,F60.0,ICD10CM,Paranoid personality disorder,Personality and Psychotic Disorders
+35207212,F60.1,ICD10CM,Schizoid personality disorder,Personality and Psychotic Disorders
+35207213,F60.2,ICD10CM,Antisocial personality disorder,Personality and Psychotic Disorders
+35207214,F60.3,ICD10CM,Borderline personality disorder,Personality and Psychotic Disorders
+35207215,F60.4,ICD10CM,Histrionic personality disorder,Personality and Psychotic Disorders
+35207216,F60.5,ICD10CM,Obsessive-compulsive personality disorder,Personality and Psychotic Disorders
+35207217,F60.6,ICD10CM,Avoidant personality disorder,Personality and Psychotic Disorders
+35207218,F60.7,ICD10CM,Dependent personality disorder,Personality and Psychotic Disorders
+45581467,F60.81,ICD10CM,Narcissistic personality disorder,Personality and Psychotic Disorders
+35207219,F60.9,ICD10CM,"Personality disorder, unspecified",Personality and Psychotic Disorders
+35207237,F69,ICD10CM,Unspecified disorder of adult personality and behavior,Personality and Psychotic Disorders
+35207126,F20.0,ICD10CM,Paranoid schizophrenia,Personality and Psychotic Disorders
+45557214,F60.89,ICD10CM,Other specific personality disorders,Personality and Psychotic Disorders
+35207127,F20.1,ICD10CM,Disorganized schizophrenia,Personality and Psychotic Disorders

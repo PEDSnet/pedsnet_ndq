@@ -1,0 +1,31 @@
+﻿concept_id,concept_code,vocabulary_id,concept_name,category
+1102647,F50.010,ICD10CM,"Anorexia nervosa, restricting type, mild",Eating and Feeding Disorders
+1102648,F50.011,ICD10CM,"Anorexia nervosa, restricting type, moderate",Eating and Feeding Disorders
+1102649,F50.012,ICD10CM,"Anorexia nervosa, restricting type, severe",Eating and Feeding Disorders
+1102650,F50.013,ICD10CM,"Anorexia nervosa, restricting type, extreme",Eating and Feeding Disorders
+1102651,F50.014,ICD10CM,"Anorexia nervosa, restricting type, in remission",Eating and Feeding Disorders
+1102652,F50.019,ICD10CM,"Anorexia nervosa, restricting type, unspecified",Eating and Feeding Disorders
+1102653,F50.020,ICD10CM,"Anorexia nervosa, binge eating/purging type, mild",Eating and Feeding Disorders
+1102654,F50.021,ICD10CM,"Anorexia nervosa, binge eating/purging type, moderate",Eating and Feeding Disorders
+1102655,F50.022,ICD10CM,"Anorexia nervosa, binge eating/purging type, severe",Eating and Feeding Disorders
+1102656,F50.023,ICD10CM,"Anorexia nervosa, binge eating/purging type, extreme",Eating and Feeding Disorders
+1102657,F50.024,ICD10CM,"Anorexia nervosa, binge eating/purging type, in remission",Eating and Feeding Disorders
+1102658,F50.029,ICD10CM,"Anorexia nervosa, binge eating/purging type, unspecified",Eating and Feeding Disorders
+1102660,F50.21,ICD10CM,"Bulimia nervosa, mild",Eating and Feeding Disorders
+1102661,F50.22,ICD10CM,"Bulimia nervosa, moderate",Eating and Feeding Disorders
+1102662,F50.23,ICD10CM,"Bulimia nervosa, severe",Eating and Feeding Disorders
+1102663,F50.24,ICD10CM,"Bulimia nervosa, extreme",Eating and Feeding Disorders
+1102664,F50.25,ICD10CM,"Bulimia nervosa, in remission",Eating and Feeding Disorders
+1102665,F50.810,ICD10CM,"Binge eating disorder, mild",Eating and Feeding Disorders
+1102666,F50.811,ICD10CM,"Binge eating disorder, moderate",Eating and Feeding Disorders
+1102667,F50.812,ICD10CM,"Binge eating disorder, severe",Eating and Feeding Disorders
+1102668,F50.813,ICD10CM,"Binge eating disorder, extreme",Eating and Feeding Disorders
+1102669,F50.814,ICD10CM,"Binge eating disorder, in remission",Eating and Feeding Disorders
+1102670,F50.819,ICD10CM,"Binge eating disorder, unspecified",Eating and Feeding Disorders
+1102671,F50.83,ICD10CM,Pica in adults,Eating and Feeding Disorders
+45581463,F50.00,ICD10CM,"Anorexia nervosa, unspecified",Eating and Feeding Disorders
+1326506,F50.82,ICD10CM,Avoidant/restrictive food intake disorder,Eating and Feeding Disorders
+37200329,F50.89,ICD10CM,Other specified eating disorder,Eating and Feeding Disorders
+35207195,F50.9,ICD10CM,"Eating disorder, unspecified",Eating and Feeding Disorders
+35207287,F98.3,ICD10CM,Pica of infancy and childhood,Eating and Feeding Disorders
+1102659,F50.20,ICD10CM,"Bulimia nervosa, unspecified",Eating and Feeding Disorders

@@ -1,0 +1,12 @@
+﻿concept_id,concept_code,vocabulary_id,concept_name,category
+35207221,F63.1,ICD10CM,Pyromania,Impulse-Control and Conduct Disorders
+35207222,F63.2,ICD10CM,Kleptomania,Impulse-Control and Conduct Disorders
+45605507,F63.81,ICD10CM,Intermittent explosive disorder,Impulse-Control and Conduct Disorders
+35207266,F91.0,ICD10CM,Conduct disorder confined to family context,Impulse-Control and Conduct Disorders
+35207267,F91.1,ICD10CM,"Conduct disorder, childhood-onset type",Impulse-Control and Conduct Disorders
+35207268,F91.2,ICD10CM,"Conduct disorder, adolescent-onset type",Impulse-Control and Conduct Disorders
+35207269,F91.3,ICD10CM,Oppositional defiant disorder,Impulse-Control and Conduct Disorders
+35207270,F91.8,ICD10CM,Other conduct disorders,Impulse-Control and Conduct Disorders
+35207271,F91.9,ICD10CM,"Conduct disorder, unspecified",Impulse-Control and Conduct Disorders
+45605508,F63.89,ICD10CM,Other impulse disorders,Impulse-Control and Conduct Disorders
+35207224,F63.9,ICD10CM,"Impulse disorder, unspecified",Impulse-Control and Conduct Disorders

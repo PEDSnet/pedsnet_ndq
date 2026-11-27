@@ -1,0 +1,68 @@
+﻿concept_id,concept_code,vocabulary_id,concept_name,category
+45557151,F06.30,ICD10CM,"Mood disorder due to known physiological condition, unspecified",Depressive and Bipolar Disorders
+45561998,F06.31,ICD10CM,Mood disorder due to known physiological condition with depressive features,Depressive and Bipolar Disorders
+45581399,F06.32,ICD10CM,Mood disorder due to known physiological condition with major depressive-like episode,Depressive and Bipolar Disorders
+45600688,F06.33,ICD10CM,Mood disorder due to known physiological condition with manic features,Depressive and Bipolar Disorders
+45576490,F06.34,ICD10CM,Mood disorder due to known physiological condition with mixed features,Depressive and Bipolar Disorders
+45542838,F30.10,ICD10CM,"Manic episode without psychotic symptoms, unspecified",Depressive and Bipolar Disorders
+45595901,F30.11,ICD10CM,"Manic episode without psychotic symptoms, mild",Depressive and Bipolar Disorders
+45586235,F30.12,ICD10CM,"Manic episode without psychotic symptoms, moderate",Depressive and Bipolar Disorders
+45581455,F30.13,ICD10CM,"Manic episode, severe, without psychotic symptoms",Depressive and Bipolar Disorders
+35207142,F30.2,ICD10CM,"Manic episode, severe with psychotic symptoms",Depressive and Bipolar Disorders
+45542839,F30.3,ICD10CM,Manic episode in partial remission,Depressive and Bipolar Disorders
+45557200,F30.4,ICD10CM,Manic episode in full remission,Depressive and Bipolar Disorders
+35207143,F30.8,ICD10CM,Other manic episodes,Depressive and Bipolar Disorders
+35207144,F30.9,ICD10CM,"Manic episode, unspecified",Depressive and Bipolar Disorders
+45552477,F31.10,ICD10CM,"Bipolar disorder, current episode manic without psychotic features, unspecified",Depressive and Bipolar Disorders
+45591134,F31.11,ICD10CM,"Bipolar disorder, current episode manic without psychotic features, mild",Depressive and Bipolar Disorders
+45571753,F31.12,ICD10CM,"Bipolar disorder, current episode manic without psychotic features, moderate",Depressive and Bipolar Disorders
+45538061,F31.13,ICD10CM,"Bipolar disorder, current episode manic without psychotic features, severe",Depressive and Bipolar Disorders
+35207146,F31.2,ICD10CM,"Bipolar disorder, current episode manic severe with psychotic features",Depressive and Bipolar Disorders
+45571756,F31.30,ICD10CM,"Bipolar disorder, current episode depressed, mild or moderate severity, unspecified",Depressive and Bipolar Disorders
+45566839,F31.31,ICD10CM,"Bipolar disorder, current episode depressed, mild",Depressive and Bipolar Disorders
+45538062,F31.32,ICD10CM,"Bipolar disorder, current episode depressed, moderate",Depressive and Bipolar Disorders
+35207147,F31.4,ICD10CM,"Bipolar disorder, current episode depressed, severe, without psychotic features",Depressive and Bipolar Disorders
+45542841,F31.61,ICD10CM,"Bipolar disorder, current episode mixed, mild",Depressive and Bipolar Disorders
+45591135,F31.62,ICD10CM,"Bipolar disorder, current episode mixed, moderate",Depressive and Bipolar Disorders
+45576539,F31.63,ICD10CM,"Bipolar disorder, current episode mixed, severe, without psychotic features",Depressive and Bipolar Disorders
+45547703,F31.64,ICD10CM,"Bipolar disorder, current episode mixed, severe, with psychotic features",Depressive and Bipolar Disorders
+45566840,F31.70,ICD10CM,"Bipolar disorder, currently in remission, most recent episode unspecified",Depressive and Bipolar Disorders
+45566841,F31.71,ICD10CM,"Bipolar disorder, in partial remission, most recent episode hypomanic",Depressive and Bipolar Disorders
+45591136,F31.72,ICD10CM,"Bipolar disorder, in full remission, most recent episode hypomanic",Depressive and Bipolar Disorders
+45595903,F31.73,ICD10CM,"Bipolar disorder, in partial remission, most recent episode manic",Depressive and Bipolar Disorders
+45576540,F31.74,ICD10CM,"Bipolar disorder, in full remission, most recent episode manic",Depressive and Bipolar Disorders
+45557201,F31.75,ICD10CM,"Bipolar disorder, in partial remission, most recent episode depressed",Depressive and Bipolar Disorders
+45542842,F31.76,ICD10CM,"Bipolar disorder, in full remission, most recent episode depressed",Depressive and Bipolar Disorders
+45542843,F31.77,ICD10CM,"Bipolar disorder, in partial remission, most recent episode mixed",Depressive and Bipolar Disorders
+45538063,F31.78,ICD10CM,"Bipolar disorder, in full remission, most recent episode mixed",Depressive and Bipolar Disorders
+45542844,F31.81,ICD10CM,Bipolar II disorder,Depressive and Bipolar Disorders
+35207150,F32.0,ICD10CM,"Major depressive disorder, single episode, mild",Depressive and Bipolar Disorders
+35207151,F32.1,ICD10CM,"Major depressive disorder, single episode, moderate",Depressive and Bipolar Disorders
+35207152,F32.2,ICD10CM,"Major depressive disorder, single episode, severe without psychotic features",Depressive and Bipolar Disorders
+35207153,F32.3,ICD10CM,"Major depressive disorder, single episode, severe with psychotic features",Depressive and Bipolar Disorders
+45576541,F32.4,ICD10CM,"Major depressive disorder, single episode, in partial remission",Depressive and Bipolar Disorders
+45547704,F32.5,ICD10CM,"Major depressive disorder, single episode, in full remission",Depressive and Bipolar Disorders
+37200319,F32.81,ICD10CM,Premenstrual dysphoric disorder,Depressive and Bipolar Disorders
+37200320,F32.89,ICD10CM,Other specified depressive episodes,Depressive and Bipolar Disorders
+35207155,F32.9,ICD10CM,"Major depressive disorder, single episode, unspecified",Depressive and Bipolar Disorders
+766349,F32.A,ICD10CM,"Depression, unspecified",Depressive and Bipolar Disorders
+35207156,F33.0,ICD10CM,"Major depressive disorder, recurrent, mild",Depressive and Bipolar Disorders
+35207157,F33.1,ICD10CM,"Major depressive disorder, recurrent, moderate",Depressive and Bipolar Disorders
+35207158,F33.2,ICD10CM,"Major depressive disorder, recurrent severe without psychotic features",Depressive and Bipolar Disorders
+35207159,F33.3,ICD10CM,"Major depressive disorder, recurrent, severe with psychotic symptoms",Depressive and Bipolar Disorders
+45547706,F33.40,ICD10CM,"Major depressive disorder, recurrent, in remission, unspecified",Depressive and Bipolar Disorders
+45552479,F33.41,ICD10CM,"Major depressive disorder, recurrent, in partial remission",Depressive and Bipolar Disorders
+45571761,F33.42,ICD10CM,"Major depressive disorder, recurrent, in full remission",Depressive and Bipolar Disorders
+35207160,F33.8,ICD10CM,Other recurrent depressive disorders,Depressive and Bipolar Disorders
+35207161,F33.9,ICD10CM,"Major depressive disorder, recurrent, unspecified",Depressive and Bipolar Disorders
+35207162,F34.0,ICD10CM,Cyclothymic disorder,Depressive and Bipolar Disorders
+37200321,F34.81,ICD10CM,Disruptive mood dysregulation disorder,Depressive and Bipolar Disorders
+37200322,F34.89,ICD10CM,Other specified persistent mood disorders,Depressive and Bipolar Disorders
+35207165,F34.9,ICD10CM,"Persistent mood [affective] disorder, unspecified",Depressive and Bipolar Disorders
+35207166,F39,ICD10CM,Unspecified mood [affective] disorder,Depressive and Bipolar Disorders
+35207148,F31.5,ICD10CM,"Bipolar disorder, current episode depressed, severe, with psychotic features",Depressive and Bipolar Disorders
+45576538,F31.60,ICD10CM,"Bipolar disorder, current episode mixed, unspecified",Depressive and Bipolar Disorders
+35207145,F31.0,ICD10CM,"Bipolar disorder, current episode hypomanic",Depressive and Bipolar Disorders
+45538064,F31.89,ICD10CM,Other bipolar disorder,Depressive and Bipolar Disorders
+35207149,F31.9,ICD10CM,"Bipolar disorder, unspecified",Depressive and Bipolar Disorders
+35207163,F34.1,ICD10CM,Dysthymic disorder,Depressive and Bipolar Disorders

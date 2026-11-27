@@ -1,0 +1,47 @@
+﻿concept_id,concept_code,vocabulary_id,concept_name,category
+35207120,F06.4,ICD10CM,Anxiety disorder due to known physiological condition,Anxiety and Related Disorders
+45552480,F40.00,ICD10CM,"Agoraphobia, unspecified",Anxiety and Related Disorders
+45581459,F40.01,ICD10CM,Agoraphobia with panic disorder,Anxiety and Related Disorders
+45557205,F40.10,ICD10CM,"Social phobia, unspecified",Anxiety and Related Disorders
+45600742,F40.11,ICD10CM,"Social phobia, generalized",Anxiety and Related Disorders
+45600743,F40.230,ICD10CM,Fear of blood,Anxiety and Related Disorders
+45562046,F40.231,ICD10CM,Fear of injections and transfusions,Anxiety and Related Disorders
+45600744,F40.232,ICD10CM,Fear of other medical care,Anxiety and Related Disorders
+45571762,F40.233,ICD10CM,Fear of injury,Anxiety and Related Disorders
+45576544,F40.240,ICD10CM,Claustrophobia,Anxiety and Related Disorders
+45566844,F40.241,ICD10CM,Acrophobia,Anxiety and Related Disorders
+45533103,F40.242,ICD10CM,Fear of bridges,Anxiety and Related Disorders
+45538067,F40.243,ICD10CM,Fear of flying,Anxiety and Related Disorders
+45538068,F40.248,ICD10CM,Other situational type phobia,Anxiety and Related Disorders
+45552481,F40.290,ICD10CM,Androphobia,Anxiety and Related Disorders
+45586242,F40.291,ICD10CM,Gynephobia,Anxiety and Related Disorders
+45533104,F40.298,ICD10CM,Other specified phobia,Anxiety and Related Disorders
+35207167,F40.8,ICD10CM,Other phobic anxiety disorders,Anxiety and Related Disorders
+35207168,F40.9,ICD10CM,"Phobic anxiety disorder, unspecified",Anxiety and Related Disorders
+35207169,F41.0,ICD10CM,Panic disorder [episodic paroxysmal anxiety],Anxiety and Related Disorders
+35207170,F41.1,ICD10CM,Generalized anxiety disorder,Anxiety and Related Disorders
+35207171,F41.3,ICD10CM,Other mixed anxiety disorders,Anxiety and Related Disorders
+35207172,F41.8,ICD10CM,Other specified anxiety disorders,Anxiety and Related Disorders
+35207173,F41.9,ICD10CM,"Anxiety disorder, unspecified",Anxiety and Related Disorders
+37200323,F42.2,ICD10CM,Mixed obsessional thoughts and acts,Anxiety and Related Disorders
+37200324,F42.3,ICD10CM,Hoarding disorder,Anxiety and Related Disorders
+37200326,F42.8,ICD10CM,Other obsessive-compulsive disorder,Anxiety and Related Disorders
+37200327,F42.9,ICD10CM,"Obsessive-compulsive disorder, unspecified",Anxiety and Related Disorders
+45533111,F45.22,ICD10CM,Body dysmorphic disorder,Anxiety and Related Disorders
+35207223,F63.3,ICD10CM,Trichotillomania,Anxiety and Related Disorders
+35207273,F93.8,ICD10CM,Other childhood emotional disorders,Anxiety and Related Disorders
+35207276,F94.1,ICD10CM,Reactive attachment disorder of childhood,Anxiety and Related Disorders
+35207277,F94.2,ICD10CM,Disinhibited attachment disorder of childhood,Anxiety and Related Disorders
+37402471,F43.81,ICD10CM,Prolonged grief disorder,Anxiety and Related Disorders
+35207274,F93.9,ICD10CM,"Childhood emotional disorder, unspecified",Anxiety and Related Disorders
+35207275,F94.0,ICD10CM,Selective mutism,Anxiety and Related Disorders
+45542847,F40.02,ICD10CM,Agoraphobia without panic disorder,Anxiety and Related Disorders
+45566843,F40.228,ICD10CM,Other natural environment type phobia,Anxiety and Related Disorders
+37200325,F42.4,ICD10CM,Excoriation (skin-picking) disorder,Anxiety and Related Disorders
+35207272,F93.0,ICD10CM,Separation anxiety disorder of childhood,Anxiety and Related Disorders
+45562045,F40.210,ICD10CM,Arachnophobia,Anxiety and Related Disorders
+45586241,F40.218,ICD10CM,Other animal type phobia,Anxiety and Related Disorders
+45533102,F40.220,ICD10CM,Fear of thunderstorms,Anxiety and Related Disorders
+45600746,F43.10,ICD10CM,"Post-traumatic stress disorder, unspecified",Anxiety and Related Disorders
+45576545,F43.11,ICD10CM,"Post-traumatic stress disorder, acute",Anxiety and Related Disorders
+45586243,F43.12,ICD10CM,"Post-traumatic stress disorder, chronic",Anxiety and Related Disorders

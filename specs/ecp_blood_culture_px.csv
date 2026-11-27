@@ -11,3 +11,4 @@ concept_id,concept_code,concept_name,vocabulary_id
 4252846,409611004,Aerobic blood culture,SNOMED
 2212980,87040,"Culture, bacterial; blood, aerobic, with isolation and presumptive identification of isolates (includes anaerobic culture, if appropriate)",CPT4
 2213001,87103,"Culture, fungi (mold or yeast) isolation, with presumptive identification of isolates; blood",CPT4
+1176227,90423-5,"Microorganism preliminary growth detection panel - Blood by Culture",LOINC
